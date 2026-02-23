@@ -1,0 +1,39 @@
+# Project outputs / datasets / large assets
+evaldata/
+YOLOX_outputs/
+results_log/
+datasets/
+pretrained/
+
+# Virtual environments
+jittor_env/
+.venv/
+venv/
+
+# Python cache / build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+
+# Jupyter / checkpoints
+.ipynb_checkpoints/
+
+# Logs / temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+image.png
+result_dance_val.md
+result_mot17_half.md
